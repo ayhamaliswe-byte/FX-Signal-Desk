@@ -20,5 +20,5 @@ jobs:
       - name: Send test message
         run: python -m fxbot telegram-test
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ 9153880191:AAGbK3s5sHcTVRBknU35EdDGiFgtO25_pZk }}
+          TELEGRAM_CHAT_ID: ${{ 6661532425 }}
